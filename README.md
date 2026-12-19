@@ -108,3 +108,8 @@ For deployment, set `PUBLIC_API_URL`, `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY
 ## Scaling to 800 users
 
 The frontend is static and can be served from a CDN. The API keeps no file or session state in memory, so Render can start additional instances. Supabase handles the shared database and storage layer. The first pressure point would be free-tier database/storage bandwidth and concurrent API requests; indexes, signed URLs and scale-to-zero/serverless capacity reduce application work, but the free-tier limits must still be monitored.
+
+## ai used
+
+I used OpenAI Codex as an AI assistant to help with project scaffolding, debugging, UI improvements, and documentation.
+

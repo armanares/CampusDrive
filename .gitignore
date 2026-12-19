@@ -1,0 +1,5 @@
+backend/node_modules/
+frontend/client/node_modules/
+frontend/client/dist/
+backend/.env
+*.log
